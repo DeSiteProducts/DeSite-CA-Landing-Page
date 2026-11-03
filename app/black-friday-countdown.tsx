@@ -39,7 +39,7 @@ export default function BlackFridayCountdown() {
           </div>
         ))}
       </div>
-      <p className="black-friday-title">Early Black Friday Sale</p>
+      <p className="black-friday-title">Black Friday is live now!</p>
     </section>
   );
 }
