@@ -1,7 +1,7 @@
 export const galvanizedModels = [
   {
     "size": "108",
-    "price": 21500,
+    "price": 22500,
     "bucket": "108",
     "main": "108ProScreenGmain.webp",
     "name": "108 ProScreen Galvanized",
@@ -18,7 +18,7 @@ export const galvanizedModels = [
   },
   {
     "size": "78",
-    "price": 13500,
+    "price": 14500,
     "bucket": "82",
     "main": "78ProScreenGalmain.webp",
     "name": "78 ProScreen Galvanized",
@@ -35,7 +35,7 @@ export const galvanizedModels = [
   },
   {
     "size": "68",
-    "price": 8500,
+    "price": 9500,
     "bucket": "66",
     "name": "68 ProScreen Galvanized",
     "slug": "68-proscreen-galvanized",
