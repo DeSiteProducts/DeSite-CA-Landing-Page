@@ -9,6 +9,7 @@ import DeferredShippingQuoteSection from "./models/_components/DeferredShippingQ
 import ImageSlider from "./models/_components/ImageSlider";
 import Link from "next/link";
 import GalvanizedCards from "./models/_components/GalvanizedCards";
+import ChristmasSaleBanner from "./_components/ChristmasSaleBanner";
 
 
 const MachineModelModal = dynamic(
@@ -289,6 +290,8 @@ export default function Home() {
   };
 
   return (
+    <>
+      <ChristmasSaleBanner />
     <main className="min-h-screen bg-gradient-to-b from-[#03122B] via-[#073073] to-[#082F72] px-6 py-12 text-white md:px-12">
       <section className="mx-auto flex w-full max-w-6xl flex-col gap-12">
         <div className="rounded-3xl border border-white/15 bg-white/8 p-8 backdrop-blur-sm md:p-12">
@@ -962,5 +965,6 @@ export default function Home() {
         model={selectedMachineModel}
       />
     </main>
+    </>
   );
 }
