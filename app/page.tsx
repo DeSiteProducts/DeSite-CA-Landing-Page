@@ -9,7 +9,6 @@ import DeferredShippingQuoteSection from "./models/_components/DeferredShippingQ
 import ImageSlider from "./models/_components/ImageSlider";
 import Link from "next/link";
 import GalvanizedCards from "./models/_components/GalvanizedCards";
-import ChristmasSaleBanner from "./_components/ChristmasSaleBanner";
 
 
 const MachineModelModal = dynamic(
@@ -290,8 +289,6 @@ export default function Home() {
   };
 
   return (
-    <>
-      <ChristmasSaleBanner />
     <main className="min-h-screen bg-gradient-to-b from-[#03122B] via-[#073073] to-[#082F72] px-6 py-12 text-white md:px-12">
       <section className="mx-auto flex w-full max-w-6xl flex-col gap-12">
         <div className="rounded-3xl border border-white/15 bg-white/8 p-8 backdrop-blur-sm md:p-12">
@@ -353,7 +350,7 @@ export default function Home() {
                 </p>
 
                 <p className="mt-3 text-center text-4xl font-extrabold tracking-tight text-white md:text-6xl">
-                  $21,500 CAD
+                  $22,500 CAD
                 </p>
 
                 {/* BOTTOM: 2 COLUMNS FOR BUTTONS */}
@@ -432,7 +429,7 @@ export default function Home() {
                 </p>
 
                 <p className="mt-3 text-center text-4xl font-extrabold tracking-tight text-white md:text-6xl">
-                  $13,500 CAD
+                  $14,500 CAD
                 </p>
                 {/* BOTTOM: 4 COLUMNS FOR BUTTONS */}
                 <div className=" grid grid-cols-1  sm:grid-cols-2 lg:grid-cols-2">
@@ -511,7 +508,7 @@ export default function Home() {
                 </p>
 
                 <p className="mt-3 text-center text-4xl font-extrabold tracking-tight text-white md:text-6xl">
-                 $8,500 CAD
+                  $9,500 CAD
                 </p>
                 {/* BOTTOM: 2 COLUMNS FOR BUTTONS */}
                 <div className=" grid grid-cols-1  sm:grid-cols-2 lg:grid-cols-2">
@@ -684,7 +681,7 @@ export default function Home() {
                 </p>
 
                 <p className="mt-3 text-center text-4xl font-extrabold tracking-tight text-white md:text-6xl">
-                  $8,500 CAD
+                  $9,500 CAD
                 </p>
                 {/* BOTTOM: 2 COLUMNS FOR BUTTONS */}
                 <div className=" grid grid-cols-1  sm:grid-cols-2 lg:grid-cols-2">
@@ -761,7 +758,7 @@ export default function Home() {
                 </p>
 
                 <p className="mt-3 text-center text-4xl font-extrabold tracking-tight text-white md:text-6xl">
-                  $4,700 CAD
+                  $4,900 CAD
                 </p>
                 {/* BOTTOM: 2 COLUMNS FOR BUTTONS */}
                 <div className=" grid grid-cols-1  sm:grid-cols-2 lg:grid-cols-2">
@@ -965,6 +962,5 @@ export default function Home() {
         model={selectedMachineModel}
       />
     </main>
-    </>
   );
 }
